@@ -1,2 +1,0 @@
-{ "name": "Flash to pass", "author": "Custom", "version": "1.2", "game": "1.7.1",
-  "about": "Flash your headlights (F, or Square / X on a controller) and the driver ahead may move out of your lane.", "main": "main.js" }
